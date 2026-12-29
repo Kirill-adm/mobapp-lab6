@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Unscramble</string>
+    <string name="word_count">Слово: %1$d</string>
+    <string name="enter_your_word">Введите слово</string>
+    <string name="wrong_guess">Неверное слово!</string>
+    <string name="submit">Отправить</string>
+    <string name="skip">Пропустить</string>
+    <string name="score">Счёт: %1$d</string>
+    <string name="congratulations">Поздравляем!</string>
+    <string name="you_scored">Вы набрали %1$d очков</string>
+    <string name="play_again">Играть снова</string>
+    <string name="exit">Выход</string>
+</resources>

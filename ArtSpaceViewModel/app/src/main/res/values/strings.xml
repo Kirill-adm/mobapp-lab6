@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ArtSpace</string>
+    <string name="previous">Назад</string>
+    <string name="next">Далее</string>
+    <string name="artist_with_year">%1$s (%2$d)</string>
+    <string name="artwork1_title">Утренний свет</string>
+    <string name="artwork1_artist">А. Морозова</string>
+    <string name="artwork2_title">Вечерний город</string>
+    <string name="artwork2_artist">К. Ветров</string>
+    <string name="artwork3_title">Поле после дождя</string>
+    <string name="artwork3_artist">М. Соколова</string>
+    <string name="artwork4_title">Тихая гавань</string>
+    <string name="artwork4_artist">И. Левин</string>
+</resources>
